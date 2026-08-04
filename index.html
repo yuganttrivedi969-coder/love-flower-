@@ -1,0 +1,837 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Special Surprise 🤍</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+
+body{
+
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:#ffffff;
+overflow:hidden;
+
+}
+
+
+
+.container{
+
+text-align:center;
+padding:30px;
+
+}
+
+
+
+.glow-circle{
+
+width:180px;
+height:180px;
+margin:auto;
+border-radius:50%;
+background:linear-gradient(#fff,#ffe4ef);
+box-shadow:0 0 50px #ffd1e3;
+
+animation:soft 3s infinite alternate;
+
+}
+
+
+
+@keyframes soft{
+
+from{
+transform:scale(1);
+}
+
+to{
+transform:scale(1.1);
+}
+
+}
+
+
+
+.flower{
+
+font-size:85px;
+position:absolute;
+top:55px;
+left:50%;
+transform:translateX(-50%);
+
+animation:bloom 3s infinite alternate;
+
+}
+
+
+
+@keyframes bloom{
+
+from{
+transform:translateX(-50%) scale(.9);
+}
+
+to{
+transform:translateX(-50%) scale(1.1);
+}
+
+}
+
+
+
+h1{
+
+margin-top:35px;
+font-size:34px;
+color:#e85d9e;
+letter-spacing:1px;
+
+}
+
+
+
+.name{
+
+font-size:32px;
+font-weight:bold;
+color:#d63384;
+margin:15px;
+
+}
+
+
+
+.message{
+
+color:#777;
+font-size:17px;
+line-height:1.6;
+
+}
+
+
+
+button{
+
+margin-top:30px;
+padding:15px 40px;
+border:none;
+border-radius:50px;
+background:#f48fb1;
+color:white;
+font-size:18px;
+box-shadow:0 10px 25px #f8bbd0;
+
+}
+
+
+
+button:active{
+
+transform:scale(.9);
+
+}
+
+
+
+.spark{
+
+position:absolute;
+font-size:18px;
+animation:spark 4s linear infinite;
+
+}
+
+
+
+@keyframes spark{
+
+0%{
+transform:translateY(100vh);
+opacity:0;
+}
+
+100%{
+transform:translateY(-10vh);
+opacity:1;
+}
+
+}
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<div class="glow-circle"></div>
+
+
+<div class="flower">
+🌸
+</div>
+
+
+<h1>
+A Special Surprise
+</h1>
+
+
+<div class="name">
+Kanishka ❤️
+</div>
+
+
+<p class="message">
+
+A little beautiful moment is waiting for you ✨
+
+<br><br>
+
+From Yugant 🤍
+
+</p>
+
+
+<button onclick="openSurprise()">
+
+Open Surprise 🌸
+
+</button>
+
+
+</div>
+
+
+
+<script>
+
+
+function openSurprise(){
+
+alert("✨ Something Beautiful Is Coming...");
+
+}
+
+
+
+function sparkle(){
+
+let s=document.createElement("div");
+
+s.className="spark";
+
+s.innerHTML="✦";
+
+s.style.left=Math.random()*100+"%";
+
+s.style.animationDuration=
+(Math.random()*3+3)+"s";
+
+document.body.appendChild(s);
+
+
+setTimeout(()=>{
+
+s.remove();
+
+},5000);
+
+
+}
+
+
+setInterval(sparkle,400);
+
+
+</script>
+
+<!-- PART 2 START -->
+
+<style>
+
+.envelope-area{
+
+display:none;
+text-align:center;
+animation:fadeIn 1.5s;
+
+}
+
+
+@keyframes fadeIn{
+
+from{
+opacity:0;
+transform:scale(.8);
+}
+
+to{
+opacity:1;
+transform:scale(1);
+}
+
+}
+
+
+
+.envelope{
+
+width:280px;
+height:180px;
+background:#fff0f6;
+margin:30px auto;
+position:relative;
+border-radius:15px;
+box-shadow:0 15px 40px #f5c6d8;
+
+}
+
+
+.envelope:before{
+
+content:"";
+
+position:absolute;
+
+top:0;
+left:0;
+
+border-left:140px solid transparent;
+border-right:140px solid transparent;
+border-top:95px solid #f8bbd0;
+
+}
+
+
+
+.seal{
+
+position:absolute;
+top:65px;
+left:115px;
+
+width:50px;
+height:50px;
+
+background:#e85d9e;
+border-radius:50%;
+
+color:white;
+font-size:25px;
+
+display:flex;
+align-items:center;
+justify-content:center;
+
+}
+
+
+
+.letter-box{
+
+display:none;
+
+background:white;
+width:90%;
+max-width:360px;
+
+margin:auto;
+
+padding:30px;
+
+border-radius:20px;
+
+box-shadow:0 0 35px #f8bbd0;
+
+border:1px solid #ffd1e3;
+
+animation:openLetter 1.5s;
+
+}
+
+
+
+@keyframes openLetter{
+
+from{
+
+transform:rotateX(90deg);
+
+opacity:0;
+
+}
+
+to{
+
+transform:rotateX(0);
+
+opacity:1;
+
+}
+
+}
+
+
+
+.letter-box h2{
+
+color:#d63384;
+
+}
+
+
+
+.open-btn{
+
+background:#e85d9e;
+
+margin-top:20px;
+
+}
+
+
+
+</style>
+
+
+
+<div class="envelope-area" id="envelopeArea">
+
+
+<h2 style="color:#d63384;">
+A Letter For You 🤍
+</h2>
+
+
+<div class="envelope">
+
+
+<div class="seal">
+
+❤
+
+</div>
+
+
+</div>
+
+
+
+<button class="open-btn" onclick="openLetter()">
+
+✉️ Open Letter
+
+</button>
+
+
+</div>
+
+
+
+<div class="letter-box" id="letterBox">
+
+
+<h2>
+Dear Kanishka ❤️
+</h2>
+
+
+<p id="typingText">
+
+</p>
+
+
+</div>
+
+
+
+<script>
+
+
+function openSurprise(){
+
+document.querySelector(".container")
+.style.display="none";
+
+
+document.getElementById("envelopeArea")
+.style.display="block";
+
+
+}
+
+
+
+let msg =
+"Every beautiful moment starts with a small surprise ✨\n\n"+
+"May your life always be filled with happiness, smiles and love 🤍\n\n"+
+"From Yugant ❤️";
+
+
+let i=0;
+
+
+function openLetter(){
+
+document.getElementById("envelopeArea")
+.style.display="none";
+
+
+document.getElementById("letterBox")
+.style.display="block";
+
+
+typeText();
+
+}
+
+
+
+function typeText(){
+
+if(i<msg.length){
+
+document.getElementById("typingText").innerHTML +=
+msg[i]=="\n" ? "<br>" : msg[i];
+
+i++;
+
+setTimeout(typeText,50);
+
+}
+
+}
+
+
+</script>
+
+
+<!-- PART 3 START -->
+
+<style>
+
+.flower-area{
+
+display:none;
+text-align:center;
+animation:fade 1.5s;
+
+}
+
+
+@keyframes fade{
+
+from{
+opacity:0;
+transform:scale(.8);
+}
+
+to{
+opacity:1;
+transform:scale(1);
+}
+
+}
+
+
+
+.big-flower{
+
+font-size:120px;
+
+animation:bloomFlower 2s infinite alternate;
+
+}
+
+
+
+@keyframes bloomFlower{
+
+from{
+
+transform:scale(.9) rotate(-5deg);
+
+}
+
+to{
+
+transform:scale(1.1) rotate(5deg);
+
+}
+
+}
+
+
+
+.petal{
+
+position:absolute;
+font-size:22px;
+animation:petalFall 5s linear infinite;
+
+}
+
+
+
+@keyframes petalFall{
+
+from{
+
+transform:translateY(-10vh) rotate(0deg);
+
+opacity:1;
+
+}
+
+to{
+
+transform:translateY(110vh) rotate(360deg);
+
+opacity:.2;
+
+}
+
+}
+
+
+
+.final-screen{
+
+display:none;
+
+background:white;
+
+width:90%;
+max-width:360px;
+
+padding:35px 20px;
+
+border-radius:25px;
+
+box-shadow:0 0 40px #f8bbd0;
+
+text-align:center;
+
+animation:cardOpen 1.5s;
+
+}
+
+
+
+@keyframes cardOpen{
+
+from{
+
+transform:translateY(50px);
+
+opacity:0;
+
+}
+
+to{
+
+transform:translateY(0);
+
+opacity:1;
+
+}
+
+}
+
+
+
+.final-screen h2{
+
+color:#d63384;
+
+}
+
+
+
+.final-heart{
+
+font-size:45px;
+
+animation:heartBeat 1s infinite alternate;
+
+}
+
+
+
+@keyframes heartBeat{
+
+to{
+
+transform:scale(1.3);
+
+}
+
+}
+
+
+
+</style>
+
+
+
+
+<div class="flower-area" id="flowerArea">
+
+
+<div class="big-flower">
+
+🌸
+
+</div>
+
+
+<h2 style="color:#d63384;">
+
+A Beautiful Flower For You
+
+</h2>
+
+
+<button onclick="showFinal()">
+
+✨ Continue
+
+</button>
+
+
+</div>
+
+
+
+
+<div class="final-screen" id="finalScreen">
+
+
+<div class="final-heart">
+
+❤️
+
+</div>
+
+
+<h2>
+Happy Birthday Kanishka
+</h2>
+
+
+<p>
+
+May your life bloom like this flower 🌸
+
+<br><br>
+
+Always stay happy and keep smiling ✨
+
+<br><br>
+
+With love 🤍
+
+<br><br>
+
+<strong>
+Yugant ❤️
+</strong>
+
+</p>
+
+
+</div>
+
+
+
+
+<script>
+
+
+function openLetter(){
+
+document.getElementById("envelopeArea")
+.style.display="none";
+
+
+document.getElementById("letterBox")
+.style.display="none";
+
+
+document.getElementById("flowerArea")
+.style.display="block";
+
+
+createPetals();
+
+}
+
+
+
+function showFinal(){
+
+document.getElementById("flowerArea")
+.style.display="none";
+
+
+document.getElementById("finalScreen")
+.style.display="block";
+
+
+}
+
+
+
+function createPetals(){
+
+for(let x=0;x<35;x++){
+
+let p=document.createElement("div");
+
+p.className="petal";
+
+p.innerHTML="🌸";
+
+p.style.left=Math.random()*100+"%";
+
+p.style.animationDuration=
+(Math.random()*3+3)+"s";
+
+
+document.body.appendChild(p);
+
+}
+
+}
+
+
+
+</script>
+
+
+
+</body>
+</html>
